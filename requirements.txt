@@ -1,0 +1,11 @@
+pandas
+lxml
+pymongo
+qdrant-client
+sqlalchemy
+pymysql
+pypdf
+
+ruff
+mypy
+pre-commit
